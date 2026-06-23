@@ -1,0 +1,27 @@
+[
+    {
+        "time": 0,
+        "instruction": "forward",
+        "distance": 32
+    },
+    {
+        "time": 6,
+        "instruction": "left",
+        "distance": 20
+    },
+    {
+        "time": 12,
+        "instruction": "forward",
+        "distance": 12
+    },
+    {
+        "time": 18,
+        "instruction": "right",
+        "distance": 5
+    },
+    {
+        "time": 25,
+        "instruction": "arrived",
+        "distance": 0
+    }
+]
